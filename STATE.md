@@ -17,6 +17,10 @@ and the 2026-11-15 program-counter screenshots from `claude/focused-darwin-qlo8x
 | **Retention** (new 2026-10-08) | 🟡 Running (`curriculum/RETENTION.md` → Recall log). XOR: ✅ 2026-11-17 and ✅ 2026-11-23, next due **2026-11-30**. Python: ✅ 2026-11-17, due since 2026-11-20. Integration by parts: 🟡 2026-11-02, due since 2026-11-03 | Python check (overdue) · XOR on 30 Nov · ⬜ integration by parts: keep it due while 18.01 is paused, or hold it until 18.01 restarts (his call) · ⬜ **Rule on the keep list** (still Claude's draft) · ⬜ idea: a maths/physics-heavy stretch after the CPU (analog / control) | — |
 | RC car · irrigation · handheld · RC plane | ⏸️ parked | — | Superseded as the starting slate by Bench to Flight (see `PROJECTS.md`) |
 
+## Ruled 2026-11-28
+- **The focus: build it yourself** (Joshua, 2026-11-28: *"I agree on the focus... let's zoom in and really keep it to that"*). Three things run: **JF-TC1**, **Nand2Tetris Part I** (Projects 4 to 6) and **the bench** (Stage 0 to the logic probe, then the Stage 1 CPU). The rule: **do it, or do more of it**. More hours, more depth, the next stage or filming the build count; a new course, source or track does not. 18.01 and CS50x stay paused. The Workbench opens on the same focus (workbench PR #33).
+- The 23 Nov order below (Nand2Tetris 4 to 6 before JF-TC1) no longer gates JF-TC1: he is already on it. Both run.
+
 ## Ruled 2026-11-23
 - **CS50P final project: JF-TC1, the SAP toolchain** (Joshua, 2026-11-23: *"toolchain is pretty much locked. I really like the toolchain idea"*). It's an assembler, a micro-step emulator and a microcode-ROM generator for the Stage 1 breadboard CPU, with the instruction set kept in one data file so it carries over to his own ISA in M1.6. Spec sheet and live demo, written by Claude: https://claude.ai/artifact/R4g79e2rrWF6ASJqk2akHt (private link). Claude wrote the spec and a JavaScript demo; **the Python is Joshua's**, and he writes it without reading the demo's source.
 - **Order: finish Nand2Tetris Part I first** (projects 4–6: machine language, the computer, the assembler), then JF-TC1 from its M1. Project 6 is the practice run for the assembler.
