@@ -11,6 +11,11 @@
 > builds; his own projects go in his own repo later, with Joshua helping. The RC car below was his
 > pick — where it ends up is his call.
 
+> ⏰ **2026-12-13: an alarm clock is lined up as the first applied build** (Joshua; see `STATE.md` → Ruled
+> 2026-12-13). A bedside clock that is hard to switch off half-asleep, so no phone is needed in the bedroom. It
+> starts after the current focus, not before, and it is separate from the Bench to Flight capstone. Its first
+> steps (a board, a button, a buzzer) overlap the Workbench's proposed *Microcontroller taster*, which is still
+> unruled.
 
 Four candidates, from the 2026-08-30 conversation. **His brother proposed the RC car; Joshua
 proposed the irrigation system, the handheld and the RC plane.** ⛔ Nothing here is committed —
